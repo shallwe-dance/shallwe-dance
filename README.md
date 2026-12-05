@@ -3,7 +3,7 @@
  me = {
     'name' : 'Sewoong Jeong',
     'interest' : ['Data Centers', 'Distributed Systems', 'DB', 'Network', 'AI'],
-    'location' : {'Republic of Korea' : ['Suwon', 'Seoul']},
+    'location' : {'Republic of Korea' : ['Suwon', 'Seoul', 'Seongnam']},
     'language' : ['Korean', 'English'],
  }
 ```
